@@ -1,1 +1,3 @@
 -r requirements/production.txt
+pytest
+pytest-playwright
